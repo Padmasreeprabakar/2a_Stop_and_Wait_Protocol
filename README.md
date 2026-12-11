@@ -1,4 +1,4 @@
-##   Ex No : 01
+##   Ex No : 2a
 ## 2a_Stop_and_Wait_Protocol
 ### Name : Padmasree.P  
 ### Reg No : 212225225001
